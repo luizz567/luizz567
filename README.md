@@ -5,7 +5,7 @@
 
 <div align="center">
  
- 🔭 Estudante de Ciência da Computação-UFAPE.
+ 🔭 Bacharel em Ciência da Computação-UFAPE.
 
  👔 Analista DevOps na **Samplemed**
  
